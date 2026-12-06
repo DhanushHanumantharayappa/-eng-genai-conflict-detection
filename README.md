@@ -19,7 +19,7 @@ data/       abstracts: pair{1,2,3}_a.txt and pair{1,2,3}_b.txt
 gold/       gold-label JSON files (one per pair)
 pdfs/       full-text PDFs (used in Assignment 2)
 outputs/    model outputs, one JSON per pair x strategy
-report/       final 2-page report (PDF/DOCX)
+report/     final 2-page report (PDF/DOCX)
 prompts.py  the two prompt templates (A_zero_shot, B_structured)
 run.py      runs all strategies on all pairs and saves JSON
 evaluate.py builds results.csv (conflict type is checked automatically)
