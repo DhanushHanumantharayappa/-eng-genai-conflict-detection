@@ -1,0 +1,21 @@
+{
+  "pair_id": "hanumantharayappa-pair2",
+  "domain": "computer science (NLP interpretability)",
+  "paper_a": {
+    "title": "Attention is not Explanation",
+    "authors": "Sarthak Jain, Byron C. Wallace",
+    "year": 2019,
+    "doi_or_url": "https://arxiv.org/abs/1902.10186"
+  },
+  "paper_b": {
+    "title": "Attention is not not Explanation",
+    "authors": "Sarah Wiegreffe, Yuval Pinter",
+    "year": 2019,
+    "doi_or_url": "https://arxiv.org/abs/1908.04626"
+  },
+  "conflicting_claim": "Whether attention weights in RNN-based NLP models provide a meaningful (faithful) explanation of model predictions.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Abstract; Section 4.1 (Table 2): Kendall tau between attention and gradient / leave-one-out importance is modest for BiLSTM encoders (for example mean 0.37 on IMDB); Section 4.2.1 (Figure 6): permuting attention weights often barely changes the output; Section 4.2.2 (Figure 7): adversarial attention distributions with very different weights yield near-identical predictions; Section 6: attention is at best questionable as explanation.",
+  "evidence_b": "Abstract and Section 2.1: attention distributions are not a primitive, and the existence of alternative distributions does not entail exclusivity; Section 3.2 (Table 2): a uniform-attention baseline shows attention is unnecessary on some datasets; Section 3.4 (Table 3): the diagnostic MLP performs better with trained LSTM attention weights (for example Diabetes F1 0.753) than with uniform (0.404) or adversarial (0.503) weights; Section 4 (Table 4, Figure 5): a model-consistent adversary is weaker than the per-instance one; Section 5: the conclusion depends on whether explanation means plausible or faithful.",
+  "explanation": "Jain and Wallace argue that attention weights in BiLSTM models are not a faithful explanation, because they correlate only weakly with gradient and leave-one-out importance and because very different adversarial attention distributions give the same predictions. Wiegreffe and Pinter accept the weak-correlation results but argue that the adversarial experiments detach attention from the model and assume that an explanation must be exclusive. With a model-consistent adversary, a seed-variance baseline and a diagnostic MLP they conclude that attention can still serve as a plausible explanation. The disagreement therefore rests largely on how explanation is defined and on the scope tested (Wiegreffe and Pinter study only binary classification with LSTMs), not on conflicting measurements."
+}

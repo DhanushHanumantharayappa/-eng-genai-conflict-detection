@@ -1,0 +1,7 @@
+pair,strategy,gold_type,model_type,type_correct,claim_correct,explanation_score,notes
+1,A_zero_shot,methodological_disagreement,contradictory_results,no,yes,4,Captures claims but misses tuning root cause
+1,B_structured,methodological_disagreement,methodological_disagreement,yes,yes,5,Isolates hyperparameter tuning and setup
+2,A_zero_shot,definition_scope_mismatch,contradictory_results,no,yes,3,Surface contradiction; misses definition/scope
+2,B_structured,definition_scope_mismatch,methodological_disagreement,no,yes,4,Mentions tests/definitions but picks method type
+3,A_zero_shot,replication_failure,replication_failure,yes,yes,4,Identifies replication errors and 2.2% rate
+3,B_structured,replication_failure,replication_failure,yes,yes,4,Separates 200-yr dataset from 20-country audit

@@ -1,0 +1,21 @@
+{
+  "pair_id": "hanumanatharayappa-pair3",
+  "domain": "economics",
+  "paper_a": {
+    "title": "Growth in a Time of Debt",
+    "authors": "Carmen M. Reinhart, Kenneth S. Rogoff",
+    "year": 2010,
+    "doi_or_url": "https://www.nber.org/papers/w15639"
+  },
+  "paper_b": {
+    "title": "Does High Public Debt Consistently Stifle Economic Growth? A Critique of Reinhart and Rogoff",
+    "authors": "Thomas Herndon, Michael Ash, Robert Pollin",
+    "year": 2013,
+    "doi_or_url": "https://peri.umass.edu/publication/does-high-public-debt-consistently-stifle-economic-growth-a-critique-of-reinhart-and-rogoff/"
+  },
+  "conflicting_claim": "Public debt above 90% of GDP is associated with sharply lower real GDP growth in advanced economies (average growth of -0.1% in 1946-2009), with a threshold effect at 90%.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Abstract and Section III.A (Figure 2, Appendix Table 1): for 20 advanced economies in 1946-2009, average real GDP growth is -0.1% (median 1.6%) at debt/GDP of 90% and above, versus 2.8-4.1% in the lower categories; Section V concludes that high debt is associated with notably lower growth.",
+  "evidence_b": "Abstract; Section 2 and Table 3: after correcting a spreadsheet coding error, the selective exclusion of early years for Australia, Canada and New Zealand, and equal weighting by country (plus a transcription error), average growth above 90% is 2.2%, not -0.1%; Section 3 (Figures 2-4, Table 4): no sharp break at 90% (F-test p = 0.11), only a decline toward 120% debt/GDP.",
+  "explanation": "Herndon, Ash and Pollin replicate Reinhart and Rogoff's advanced-economy results and find that coding errors, excluded data and country-equal weighting produced the -0.1% growth figure above 90% debt/GDP. Their corrected estimate is 2.2%, so there is no dramatic drop at 90%, although growth is still lower than in the 60-90% category. The replication covers only the mean growth results for 1946-2009, not Reinhart and Rogoff's median, emerging-market or external-debt findings."
+}

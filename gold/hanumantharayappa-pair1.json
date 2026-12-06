@@ -1,0 +1,21 @@
+{
+  "pair_id": "hanumantharayappa-pair1",
+  "domain": "computer science (recommender systems)",
+  "paper_a": {
+    "title": "Neural Collaborative Filtering",
+    "authors": "Xiangnan He, Lizi Liao, Hanwang Zhang, Liqiang Nie, Xia Hu, Tat-Seng Chua",
+    "year": 2017,
+    "doi_or_url": "https://arxiv.org/abs/1708.05031"
+  },
+  "paper_b": {
+    "title": "Neural Collaborative Filtering vs. Matrix Factorization Revisited",
+    "authors": "Steffen Rendle, Walid Krichene, Li Zhang, John Anderson",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2005.09683"
+  },
+  "conflicting_claim": "A learned similarity function (MLP / NeuMF) outperforms the dot product of matrix factorization for collaborative filtering on MovieLens and Pinterest.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Abstract and Section 4.2 (Figure 4, Figure 5, Table 2): NeuMF achieves the best HR@10 and NDCG@10 on both datasets, with an average relative improvement of 4.5% over eALS and 4.9% over BPR; Section 4.4 (Tables 3 and 4): deeper MLPs perform better.",
+  "evidence_b": "Abstract and Section 3.3 (Figure 2): with properly tuned hyperparameters, the dot-product MF baseline outperforms MLP and NeuMF at nearly every embedding dimension on both datasets; Section 3.3.3: GMF in the NCF paper is poorly regularized; Section 3.4 (Table 1): MF reaches HR@10 0.7294 on MovieLens versus 0.7093 for MLP+GMF, and the NCF numbers were selected on the test set.",
+  "explanation": "He et al. report that neural similarity models (MLP, NeuMF) beat dot-product matrix factorization baselines such as BPR and eALS. Rendle et al. rerun the comparison on the same data splits and evaluation protocol with a carefully tuned dot-product baseline, with hyperparameters and stopping chosen on a validation set, and find that it beats MLP and NeuMF nearly everywhere. They attribute the gap to weak baseline tuning, a poorly regularized GMF, and test-set selection in the NCF numbers, while conceding that other datasets or better-tuned MLPs might change the picture."
+}
